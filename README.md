@@ -15,6 +15,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=70A5FD&center=true&vCenter=true&width=850&height=55&lines=Building+Ideas+Into+Code;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Exploring+Full+Stack+Development;Exploring+AI+Powered+Development" alt="Typing SVG" />
 </a>
 
+<div align="center">
+  <img
+    src="./Hacker_image.png"
+    alt="Hacker Developer Illustration"
+    width="85%"
+  />
+</div>
+
 <br/>
 
 <!-- PROFILE BADGES -->
@@ -95,6 +103,14 @@ I enjoy exploring new programming languages, developing modern web applications,
 
 <img src="https://skillicons.dev/icons?i=vscode,powershell,idea,git,github&theme=dark" />
 
+</div>
+
+<div align="center">
+  <img
+    src="./dev_environment.png"
+    alt="My Developer Environment"
+    width="85%"
+  />
 </div>
 
 ### 🤖 AI-Powered Developer Tools
