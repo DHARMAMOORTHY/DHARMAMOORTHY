@@ -3,25 +3,34 @@
 <!--                DHARMA MOORTHY PROFILE                  -->
 <!-- ===================================================== -->
 
-<div align="center">
 
-<!-- ANIMATED HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=DHARMA%20MOORTHY&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20MIT%20Chennai&descAlignY=58&descSize=17&animation=fadeIn" />
-
-<!-- TYPING ANIMATION -->
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=70A5FD&center=true&vCenter=true&width=850&height=55&lines=Building+Ideas+Into+Code;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Exploring+Full+Stack+Development;Exploring+AI+Powered+Development" alt="Typing SVG" />
-</a>
+<!-- ANIMATED HEADER + DEVELOPER ENVIRONMENT -->
 
 <div align="center">
+
+  <!-- Wavy Header -->
   <img
-    src="./Hacker_image.jpg"
-    alt="Hacker Developer Illustration"
-    width="85%"
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=DHARMA%20MOORTHY&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20MIT%20Chennai&descAlignY=58&descSize=17&animation=fadeIn"
   />
+
+  <!-- Compact Developer Environment Image -->
+  <img
+    src="./dev_environment.jpg"
+    alt="Developer Environment"
+    height="150"
+  />
+
+  <br/>
+
+  <!-- Typing Animation -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=70A5FD&center=true&vCenter=true&width=850&height=55&lines=Building+Ideas+Into+Code;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Exploring+Full+Stack+Development"
+    alt="Typing Animation"
+  />
+
 </div>
+
 
 <br/>
 
@@ -103,14 +112,6 @@ I enjoy exploring new programming languages, developing modern web applications,
 
 <img src="https://skillicons.dev/icons?i=vscode,powershell,idea,git,github&theme=dark" />
 
-</div>
-
-<div align="center">
-  <img
-    src="./dev_environment.jpg"
-    alt="My Developer Environment"
-    width="85%"
-  />
 </div>
 
 ### 🤖 AI-Powered Developer Tools
