@@ -17,7 +17,7 @@
 
 <div align="center">
   <img
-    src="./Hacker_image.png"
+    src="./Hacker_image.jpeg"
     alt="Hacker Developer Illustration"
     width="85%"
   />
@@ -107,7 +107,7 @@ I enjoy exploring new programming languages, developing modern web applications,
 
 <div align="center">
   <img
-    src="./dev_environment.png"
+    src="./dev_environment.jpeg"
     alt="My Developer Environment"
     width="85%"
   />
