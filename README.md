@@ -14,12 +14,6 @@
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=DHARMA%20MOORTHY&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20MIT%20Chennai&descAlignY=58&descSize=17&animation=fadeIn"
   />
 
-  <!-- Compact Developer Environment Image -->
-  <img
-    src="./dev_environment.jpg"
-    alt="Developer Environment"
-    height="150"
-  />
 
   <br/>
 
